@@ -1,0 +1,441 @@
+{
+
+
+"mobileContent" : { 
+  "HeroPage" : {
+    "heading": "Hi, I'm Noah",
+    "subheading" : "This is my Li'l Portfolio Website",
+   
+    "contacts": {
+      "email": "nhking4@gmail.com",
+      "linkedin": "LinkedIn",
+      "github": "Github"
+    },
+    "location": "Otautahi, NZ | Remote",
+
+
+     "skillsballs": {
+      "AI & Data": [
+        "ML",
+        "DataScience",
+        "AI",
+        "Heuristics",
+        "SQL",
+        "Data Management",
+        "TF",
+        "Pandas",
+        "PyTorch",
+        "Map/Reduce"
+      ],
+      "Web": [
+        "REACT",
+        "JS",
+        "Node",
+        "Vue",
+        "Full Stack Web DEV",
+        "Rest",
+        "HTML5",
+        "CSS",
+        "SCSS",
+        "JSX"
+      ],
+      "Design & UX": [
+        "UI Design",
+        "Design Systems",
+        "Typography",
+        "Animation",
+        "SVG",
+        "Responsive",
+        "A11y"
+      ],
+      "Languages": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "Kotlin (a lil)",
+        "Ps1",
+        "Dev work"
+      ],
+      "IT Admin": [
+        "M365",
+        "Exchange Online + onPrem",
+        "AD",
+        "AAD",
+        "Windows Server",
+        "Group Policy"
+      ],
+      "Networking": [
+        "Network Design",
+        "DNS",
+        "VLANs",
+        "Firewalls",
+        "DHCP",
+        "VPN",
+        "TCP/IP"
+      ],
+      "Tooling": ["Git", "GitHub", "npm"]
+    }
+
+
+  },
+
+
+  "InbetweenPage": {
+    "headertext": "Yeah, so...",
+    "segments": [
+      { "text": "I do ", "highlight": false },
+      { "text": "Machine Learning & Data Science", "highlight": true },
+      { "text": " stuff as well as ", "highlight": false },
+      { "text": "Software Dev", "highlight": true },
+      { "text": " & ", "highlight": false },
+      { "text": "webdev (Full stack)", "highlight": true },
+      { "text": " And a lot of IT things", "highlight": false }
+    ],
+
+     "contacts": {
+      "email": "nhking4@gmail.com",
+      "linkedin": "LinkedIn",
+      "github": "Github"
+    },
+
+
+    "links" : [
+      {"title" : "View All Projects", "to" : "/stuf"},
+      {"title" : "Github" , "to": "github"},
+            {"title" : "resume" , "to": "resume"}
+    ]
+  },
+  "FeatPage" : {
+   "projects" : [ 
+    {"title" : "hello world","projectname" : "geo"}, 
+    {"title" : "hello world","projectname" : "geo"}
+   ]
+
+  },
+
+  "LinksPage" : {}
+
+},
+
+"deskTopContent" : { 
+
+  "heroTitle" : "this is my portfolio website",
+  "herosubtitle" : "Howdy, I'm Noah... :)",
+
+
+  "skillsTitle" : "I do this",
+
+"qualsTitle": "Qualifications & Certs",
+
+  "quals": {
+    "1": "Master of Artifical Intelligence",
+    "2": "Bachelor of Computer science"
+  },
+
+   "skillsballs": {
+      "AI & Data": [
+        "ML",
+        "DataScience",
+        "AI",
+        "Heuristics",
+        "SQL",
+        "Data Management",
+        "TF",
+        "Pandas",
+        "PyTorch",
+        "Map/Reduce"
+      ],
+      "Web": [
+        "REACT",
+        "JS",
+        "Node",
+        "Vue",
+        "Full Stack Web DEV",
+        "Rest",
+        "HTML5",
+        "CSS",
+        "SCSS",
+        "JSX"
+      ],
+      "Design & UX": [
+        "UI Design",
+        "Design Systems",
+        "Typography",
+        "Animation",
+        "SVG",
+        "Responsive",
+        "A11y"
+      ],
+      "Languages": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "Kotlin (a lil)",
+        "Ps1",
+        "Dev work"
+      ],
+      "IT Admin": [
+        "M365",
+        "Exchange Online + onPrem",
+        "AD",
+        "AAD",
+        "Windows Server",
+        "Group Policy"
+      ],
+      "Networking": [
+        "Network Design",
+        "DNS",
+        "VLANs",
+        "Firewalls",
+        "DHCP",
+        "VPN",
+        "TCP/IP"
+      ],
+      "Tooling": ["Git", "GitHub", "npm"]
+    },
+
+ 
+
+  "heroaboutsegments": [
+      { "text": "I do ", "highlight": false },
+      { "text": "Machine Learning & Data Science", "highlight": true },
+      { "text": " stuff as well as ", "highlight": false },
+      { "text": "Software Dev", "highlight": true },
+      { "text": " & ", "highlight": false },
+      { "text": "webdev (Full stack)", "highlight": true },
+      { "text": " And a lot of IT things", "highlight": false }
+    ]
+} ,
+
+
+  "test": "tost",
+  "greeting": "Howdy",
+
+  "about": {
+    "text": "Hey Im Noah, This page is just a catalogue of my stuff. Handwritten by the by"
+  },
+  "subgreeting": "This is just a catalogue of my stuff",
+
+  "jobs": [
+    {
+      "TeWhatuOra - Health New Zealand_FW": {
+        "startdate": "2025",
+        "enddate": "",
+        "title": "Senior IT Migration Advisor",
+        "location": "Te Wai Pounamu Aotearoa",
+        "synopsis": "Creating Tooling and User Stories, Intune, M365, Digital Transformation, Migration, Data Analysis, AD, EXO, Triage, Python, Powershell",
+        "organization": "TeWhatuOra - Health New Zealand (Contractor)",
+        "something else": ""
+      },
+      "TeWhatuOra - Health New Zealand": {
+        "startdate": "2025",
+        "enddate": "2025",
+        "title": "Floorwalker - Migration Support",
+        "location": "Otautahi Aotearoa",
+        "synopsis": "Ad, Exchange, Powershell, Intune, M365, Digital Transformation, Migration, Data Analysis, Support",
+        "something else": "",
+        "organization": "TeWhatuOra - Health New Zealand (Contractor)"
+      },
+      "pcmedia": {
+        "startdate": "2022",
+        "enddate": "2023",
+        "title": "IT Engineer",
+        "location": "Te Wai Pounamu Aotearoa",
+        "synopsis": "MSP and Edu IT. Deployments, Migrations, M365, Network Design, Ad, IT Admin ",
+        "something else": "",
+        "organization": "PCMedia LTD"
+      },
+      "nlg": {
+        "startdate": "2020",
+        "enddate": "2022",
+        "title": "AV / Consumer Electronics Technician",
+        "location": "Timaru & Christchurch New Zealand",
+        "organization": "Noel Leeming Grp LTD",
+        "synopsis": "AV installation, Security Cameras, Consumer Devices",
+        "something else": ""
+      }
+    }
+  ],
+
+  "abouttextTab": {
+    "firsttext": "Hi, I'm noah",
+    "aboutsite": "this is my li'l portfolio site... ",
+
+    "hammylongtext1": " Hi so this site is just a little portfolio thing. It's written from scratch (by the way) so if there's oddities or bugs, I do sincerely apologise. Im a Graduate AI / ML Software Developer in Otautahi NZ. (Not like using AI to write software, more using software to create and train ML / AI models & Data Science Etc). Check out the catalogue for some examples.",
+    "aboutsite2": {
+      "items": [
+        {
+          "type": "regular",
+          "value": "I do "
+        },
+        {
+          "type": "highlight",
+          "value": "ML, Data Science, AI, Web Dev"
+        },
+        {
+          "type": "regular",
+          "value": " or "
+        },
+        {
+          "type": "highlight",
+          "value": "IT, Network Design + Deployment, M365 & AD, Azure"
+        }
+      ]
+    },
+    "about site link text": "here",
+
+    "contacts": {
+      "email": "nhking4@gmail.com",
+      "linkedin": "LinkedIn",
+      "github": "Github"
+    },
+
+    "location": "Otautahi, NZ | Remote",
+
+    "skillsballs": {
+      "AI & Data": [
+        "ML",
+        "DataScience",
+        "AI",
+        "Heuristics",
+        "SQL",
+        "Data Management",
+        "TF",
+        "Pandas",
+        "PyTorch",
+        "Map/Reduce"
+      ],
+      "Web": [
+        "REACT",
+        "JS",
+        "Node",
+        "Vue",
+        "Full Stack Web DEV",
+        "Rest",
+        "HTML5",
+        "CSS",
+        "SCSS",
+        "JSX"
+      ],
+      "Design & UX": [
+        "UI Design",
+        "Design Systems",
+        "Typography",
+        "Animation",
+        "SVG",
+        "Responsive",
+        "A11y"
+      ],
+      "Languages": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "Kotlin (a lil)",
+        "Ps1",
+        "Dev work"
+      ],
+      "IT Admin": [
+        "M365",
+        "Exchange Online + onPrem",
+        "AD",
+        "AAD",
+        "Windows Server",
+        "Group Policy"
+      ],
+      "Networking": [
+        "Network Design",
+        "DNS",
+        "VLANs",
+        "Firewalls",
+        "DHCP",
+        "VPN",
+        "TCP/IP"
+      ],
+      "Tooling": ["Git", "GitHub", "npm"]
+    }
+  },
+
+  "otheraboutpage": {
+    "summary1": "I'm noah, I'm a Data Science, Artificial Intelligence Grad seeking new roles",
+
+    "site": "See Projects here"
+  },
+
+  "quals": [
+    {
+      "type": "masters",
+      "qual": "Master of Artificial Intelligence",
+      "Where": "University of Canterbury",
+      "date": "2025",
+      "things": "Data Science, Machine Learning, Statistics, Artificial Intelligence",
+      "grade": "Merit"
+    },
+    {
+      "type": "undergrad",
+      "qual": "Bachelor of Computer Science",
+      "Where": "University of Canterbury",
+      "date": "2021",
+      "things": "Algorithm Design + Analysis, Languages including Java, Python, C, C++. Git & OOP design. REST APIs. Hadoop, Spark, R... ",
+      "grade": "Merit"
+    }
+  ],
+  "fullskills": [
+    {
+      "header": "Web Development",
+      "icon": "Web",
+      "skills": [
+        "REACT",
+        "JS",
+        "Node",
+        "Vue",
+        "Full Stack Web DEV",
+        "SQL",
+        "MongoDB",
+        "Rest"
+      ]
+    },
+    {
+      "header": "Languages",
+      "icon": "code",
+      "skills": ["Python", "Java", "C/C++", "JS", "Kotlin"]
+    },
+    {
+      "header": "Data Science / ML Frameworks",
+      "icon": "data",
+      "skills": ["TensorFlow", "Pytorch", "R", "Pandas", "SparkScala", "Hadoop"]
+    },
+    {
+      "header": "ML & AI",
+      "icon": "ai",
+      "skills": [
+        "Machine Learning",
+        "Neural Network Design",
+        "Heuristic Analysis",
+        "Fine-Tuning"
+      ]
+    },
+    {
+      "header": "Data Analysis",
+      "icon": "datanalysis",
+      "skills": [
+        "Data Analysis",
+        "Regression Analysis",
+        "Large Data Processing",
+        "Map/Reduce"
+      ]
+    },
+    {
+      "header": "IT / Cloud Administration",
+      "icon": "IT",
+      "skills": [
+        "Microsoft Cloud Admin",
+        "EXO & OnPrem",
+        "Ad, Entra",
+        "MS & Linux Servers"
+      ]
+    }
+  ]
+}

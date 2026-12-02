@@ -1,0 +1,142 @@
+{
+
+
+
+  "headings" : {
+    "title" : "Bunch of things I've made, built or summtted",
+    "subtitle" : "It's not quiet everything I've done, but there's oodles here",
+    "summary1" :[]
+  },
+  "featured": ["geo", "ds"],
+
+  "debug": {
+    "sectionId": "2",
+    "variant": "dense",
+    "sectiontitleA": "other",
+    "sectiontitleB": "things",
+    "sectionBlurb": "",
+    "sectionProjects": [
+      {
+        "id": "monitorMinder",
+        "bgImage": "bgl1"
+      },
+      {
+        "id": "geo",
+        "bgImage": "dgbackground"
+      },
+      {
+        "id": "ds",
+        "bgImage": "dgbackground"
+      },
+      {
+        "id": "portfolio",
+        "bgImage": "dgbackground"
+      },
+      {
+        "id": "dict",
+        "bgImage": "dgbackground"
+      },
+      {
+        "id": "nowplayingcarview",
+        "bgImage": "dgbackground"
+      }
+    ]
+  },
+
+  "sections": [
+
+
+
+    {
+      "sectionId": "3",
+      "variant_d": "large",
+      "sectiontitleA": "Things I'm Working on ",
+      "sectiontitleB": "Slowly",
+      "sectionBlurb": "however slowly",
+      "title" : "Things I'm Workin' on ",
+      "headertitle" :"in Progess",
+      "subtitle" : "I'll update them... I guess",
+      "description" : "I'll update them... I guess",
+      "sectionProjects": [
+
+        "ds",
+        "geo",
+        "ASCII_GAMES",
+        "uploadle",
+        "dict",
+        "lazyRepack",
+        "drawnLib"
+
+      ],
+      "denseChunk": ["chrome-Retail", "chrome-AZURECP", "pixelart"]
+    },
+
+
+
+
+    {
+      "sectionId": "2",
+      "variant_d": "dense",
+      "sectiontitleA": "Releases",
+      "sectiontitleB": "things",
+      "title" : "You Can use These now",
+                "headertitle" :"Downloads & Tools",
+
+      "description" : "I'll update them... I guess",
+      "sectionBlurb": "",
+      "sectionProjects": [
+        "monitorMinder",  
+        "portfolio",
+        "uploadle",
+        "nowplayingcarview",
+  
+        "pixelart",
+        "nowplayingcarview",
+        "todoandroid",
+           "chrome-Retail",
+        "chrome-AZURECP",
+        "itstuff"
+      ],
+      "denseChunk": ["chrome-Retail", "chrome-AZURECP", "pixelart"]
+    },{
+      "sectionId": "5",
+      "variant_d": "regular",
+      "sectiontitleA": "Fun Stuff",
+      "sectiontitleB": "Slowly",
+      "title" : "Fun Things I host",
+                "headertitle" :"Fun!",
+      "description" : "I'll update them... I guess",
+      "sectionBlurb": "however slowly",
+      "sectionProjects": [
+
+        "uploadle",
+         "dict"
+
+      ],
+      "denseChunk": ["chrome-Retail", "chrome-AZURECP", "pixelart"]
+    },
+
+
+    {
+      "sectionId": "3",
+      "variant_d": "dense",
+      "sectiontitleA": "things from ",
+      "sectiontitleB": "undergrad",
+      "title": "University Stuff",
+      "headertitle" :"Uni Stuff",
+
+      "sectionBlurb": "",
+
+      "subtitle" : "I'll update them... I guess",
+      "sectionProjects": [
+        "Stats_reg_ML",
+        "nodeJS",
+        "RGB-cam",
+        "MassiveData",
+        "HTTP_C",
+        "Weather",
+        "Algorithm"
+      ]
+    }
+  ]
+}
